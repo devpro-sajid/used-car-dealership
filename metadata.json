@@ -1,0 +1,6 @@
+{
+  "name": "SellMyCarScrap",
+  "description": "Sell your scrap, accident-damaged, non-running, or expired Mulkiya car for instant cash across Sharjah, Dubai & all 7 UAE Emirates. Free valuation & free towing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
